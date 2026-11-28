@@ -1,14 +1,15 @@
+
 {
   "name": "dailydinlipi",
   "version": "0.1.0",
   "private": true,
-"scripts": {
-  "dev": "next dev",
-  "build": "prisma generate && next build",
-  "start": "next start",
-  "lint": "eslint",
-  "db:deploy": "prisma migrate deploy"
-},
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "db:deploy": "prisma migrate deploy"
+  },
   "dependencies": {
     "@hookform/resolvers": "^7.0.9",
     "@prisma/client": "^6.19.3",
